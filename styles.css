@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background: rgb(144, 165, 85);
+    margin-top: 50px;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+.traffic-container {
+    width: 120px;
+    background: black;
+    padding: 20px;
+    border-radius: 15px;
+    margin: auto;
+}
+
+.light {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 15px auto;
+    background: #333;
+    transition: 0.3s;
+}
+
+/* ACTIVE LIGHTS */
+.red.active {
+    background: red;
+    box-shadow: 0 0 25px red;
+}
+
+.yellow.active {
+    background: yellow;
+    box-shadow: 0 0 25px yellow;
+}
+
+.green.active {
+    background: limegreen;
+    box-shadow: 0 0 25px limegreen;
+}
+/* .red.active { background: red; box-shadow: 0 0 25px red; }
+.yellow.active { background: yellow; box-shadow: 0 0 25px yellow; }
+.green.active { background: limegreen; box-shadow: 0 0 25px limegreen; } */
+
+.controls {
+    margin-top: 30px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+#status {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 18px;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traffic Light Simulator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Traffic Light Simulator</h1>
+
+  <!-- the traffic lights container -->
+  <div class="traffic-container">
+    <div id="red" class="light red"></div>
+    <div id="yellow" class="light yellow"></div>
+    <div id="green" class="light green"></div>
+  </div>
+
+  <div class="controls">
+    <button onclick="startStopAuto()">Start / Stop Automatic</button>
+    <button onclick="toggleManual()">Manual Mode</button>
+    <button onclick="manualChange()">Manual Change</button>
+    <button onclick="clearLights()">Clear Lights</button>
+  </div>
+
+  <p id="status">Mode: Automatic</p>
+
+  <!-- javascript file -->
+  <script src="traffic.js" defer></script>
+
+</body>
+</html>
